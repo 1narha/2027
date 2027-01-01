@@ -1,309 +1,78 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>365 — My Year of Growth</title>
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#faf9f7">
+<title>A year of becoming · 2027</title>
 <style>
-*{box-sizing:border-box}
-:root{
---bg:#f7f4f0;
---card:#fff;
---ink:#40364a;
---muted:#8b8193;
---accent:#b49acf;
---line:#eee8f0;
-}
-@media(prefers-color-scheme:dark){
-:root{--bg:#19171d;--card:#25212c;--ink:#f3edf7;--muted:#b4a9be;--line:#3b3444}
-}
-body{
-margin:0;background:var(--bg);
-color:var(--ink);
-font-family:-apple-system,BlinkMacSystemFont,sans-serif;
-}
-main{max-width:650px;margin:auto;padding:24px 16px 40px}
-h1{font-size:36px;letter-spacing:-1.5px;margin:8px 0}
-h2{font-size:20px;margin:0 0 14px}
-p{color:var(--muted);font-size:13px}
-.eyebrow{font-size:10px;letter-spacing:3px;color:var(--muted)}
-.card{
-background:var(--card);
-border-radius:24px;padding:20px;
-margin:14px 0;
-box-shadow:0 4px 20px #00000005;
-}
-button{
-font:inherit;border:0;border-radius:14px;
-padding:12px 16px;cursor:pointer;
-background:var(--line);color:var(--ink);
-}
-.tabs{display:flex;gap:8px;margin:20px 0}
-.tabs button{flex:1;font-size:14px}
-button.active,.primary{
-background:var(--accent);color:white;
-}
-#ring{width:100%;max-width:430px;display:block;margin:auto}
-.legend{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;text-align:center}
-.legend button{background:none;padding:4px;font-size:10px}
-.dot{width:9px;height:9px;border-radius:50%;display:block;margin:0 auto 5px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
-.stat{padding:12px 4px;background:var(--bg);border-radius:16px}
-.stat strong{font-size:24px;display:block}
-.stat small{font-size:10px;color:var(--muted)}
-.datebar{display:flex;align-items:center;justify-content:space-between;text-align:center}
-.datebar strong{font-size:21px}
-.datebar small{display:block;color:var(--muted);margin-top:4px}
-label.habit{
-display:flex;align-items:center;gap:12px;
-padding:17px 0;border-bottom:1px solid var(--line);
-font-size:14px;line-height:1.5;cursor:pointer;
-}
-input[type=checkbox]{width:23px;height:23px;accent-color:var(--accent);flex-shrink:0}
-.primary{width:100%;margin-top:16px}
-.bar{height:7px;border-radius:8px;background:var(--line);overflow:hidden;margin-top:14px}
-.bar div{height:100%;background:var(--accent);border-radius:8px}
-.footer{text-align:center;font-size:12px;color:var(--muted);margin-top:24px}
-.actions{display:flex;gap:8px}
-.actions button{flex:1;font-size:12px}
+*{box-sizing:border-box} :root{color-scheme:light;--bg:#faf9f7;--ink:#49414f;--muted:#756a7b;--line:#ebe5e9;--accent:#f2ccd9;--select:#a58ba8}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;-webkit-tap-highlight-color:transparent}button,input{font:inherit}button{cursor:pointer;color:inherit;background:white;border:0;touch-action:manipulation}button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid #80628a;outline-offset:3px}button:disabled{opacity:.3;cursor:default}[hidden]{display:none!important}main{max-width:1120px;margin:auto;padding:30px 20px max(25px,env(safe-area-inset-bottom))}header{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:20px}.eyebrow{letter-spacing:2.6px;font-size:10px;font-weight:650;color:var(--muted)}h1{font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:-1.5px;margin:9px 0 5px;font-weight:650}.subtitle{font-size:13px;color:var(--muted);font-style:italic;margin:0}.flower{color:#b69dbe;width:31px;height:31px;margin-top:4px}.tracker-tabs,.views{display:flex;gap:4px;background:#f0edef;border:1px solid #ece7eb;border-radius:13px;padding:4px}.tracker-tabs{max-width:370px;margin-bottom:15px}.tracker-tabs button,.views button{flex:1;padding:9px 7px;border-radius:9px;background:transparent;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}.tracker-tabs button[aria-pressed=true],.views button[aria-pressed=true]{background:white;color:var(--ink);box-shadow:0 1px 4px #4b324513}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:15px}.stat{background:white;border:1px solid var(--edge);border-radius:15px;padding:14px 16px;min-width:0}.stat strong{display:block;font-size:clamp(23px,4vw,34px);line-height:1.15;font-weight:650;letter-spacing:-.8px;font-variant-numeric:tabular-nums}.stat span{font-size:12px;color:var(--muted)}.workspace{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:15px;align-items:start}.card{min-width:0;background:white;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 5px 18px #58435305}.views{margin-bottom:20px}.month-head,.date-head{display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:center;margin-bottom:18px}.month-head h2,.date-head h2{font-size:22px;font-weight:650;letter-spacing:-.5px;line-height:1.2;margin:0}.month-head p,.date-head p{font-size:12px;color:var(--muted);margin:4px 0 0}.arrow{width:34px;height:34px;flex:0 0 34px;border-radius:10px;border:1px solid var(--line);display:grid;place-items:center;font-size:22px;line-height:1}.arrow:not(:disabled):hover,.today:hover{background:#faf8fa}.calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.weekday{text-align:center;font-size:11px;color:var(--muted);padding:0 0 6px}.day{aspect-ratio:1.2;border:1px solid var(--accent);border-radius:11px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:34px;font-size:14px;font-weight:500;padding:3px 0;transition:background .2s ease}.day.selected{outline:2px solid var(--select);outline-offset:-1px;font-weight:700}.day.done{background:var(--accent)}.day.today-date .num{text-decoration:underline;text-underline-offset:3px}.day .mark{font-size:10px;line-height:10px;height:10px;color:#66566e}.day:not(.done) .mark{visibility:hidden}.calendar-footer{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:17px;color:var(--muted);font-size:11px}.today{border:1px solid var(--line);border-radius:9px;padding:7px 9px;font-size:11px;white-space:nowrap}.section-label{font-size:10px;font-weight:650;letter-spacing:1.8px;color:var(--muted);margin:0 0 15px}.date-head{margin-bottom:15px}.segments{display:flex;gap:5px;margin-bottom:17px}.segment{flex:1;height:6px;border:1px solid var(--habit);background:white;border-radius:20px;transition:background .2s}.segment.checked{background:var(--habit)}.habits{display:grid;gap:9px}.habit{display:flex;align-items:center;gap:11px;border:1px solid var(--habit);border-radius:13px;padding:12px;background:white;cursor:pointer;transition:background .22s ease}.habit.checked{background:var(--habit)}.habit-icon{border:1px solid var(--habit);background:white;border-radius:10px;width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;color:#786b80}.habit.checked .habit-icon{background:#ffffffa0;border-color:#ffffffa0}.habit-icon svg,.flower svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.flower svg{width:31px;height:31px}.habit-text{flex:1;min-width:0}.habit-text strong{display:block;font-size:14px;font-weight:650;margin-bottom:2px}.habit-text span{display:block;color:var(--muted);font-size:12px;line-height:1.4}.habit input{appearance:none;-webkit-appearance:none;width:23px;height:23px;flex:0 0 23px;border:1px solid var(--habit);background:white;border-radius:7px;margin:0;display:grid;place-items:center;cursor:pointer}.habit input:checked{border-color:#9b8aa3}.habit input:checked:after{content:'✓';font-size:15px;line-height:1;font-weight:700;color:#65596d}.complete{width:100%;border:1px solid #b9a4ce;border-radius:12px;padding:12px;color:#695476;font-weight:650;font-size:13px;margin-top:15px;transition:background .2s}.complete.done{background:var(--accent);border-color:var(--accent)}.note{text-align:center;font-size:11px;color:var(--muted);font-style:italic;margin:12px 0 0}.annual-head{font-size:19px;font-weight:650;margin:0 0 13px}.year-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.month-tile{min-width:0;background:white;border:1px solid var(--tile);border-radius:11px;padding:9px;text-align:left}.month-tile strong{display:block;font-weight:600;font-size:11px;margin-bottom:8px}.mini-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-auto-rows:1fr;gap:2px}.mini-day{display:block;aspect-ratio:1;border:1px solid var(--tile);border-radius:2.5px;background:white}.mini-day.done{background:var(--tile)}.mini-day.empty{border:0}.ring{display:block;width:100%;max-width:440px;margin:0 auto}.ring-dot{cursor:pointer}.ring-dot:focus-visible{outline:none;stroke:#80628a;stroke-width:2}.ring-caption{text-align:center;font-size:11px;color:var(--muted);margin:5px 0 0}footer{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px;font-size:11px;color:var(--muted)}footer button{background:transparent;text-decoration:underline;text-underline-offset:3px;font-size:11px;padding:7px}.save-status:before{content:'';display:inline-block;width:6px;height:6px;background:#82a88c;border-radius:50%;margin-right:6px}.save-status.error:before{background:#c46c6c}.storage-note{font-size:11px;color:var(--muted);margin:6px 0 0}.storage-note button{font-size:11px;background:transparent;text-decoration:underline;padding:0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}@media(max-width:740px){main{padding:22px 13px max(20px,env(safe-area-inset-bottom))}.workspace{grid-template-columns:1fr}.card{padding:15px}.stats{gap:7px}.stat{padding:12px 10px}.stat span{font-size:11px}.calendar{gap:5px}.day{aspect-ratio:1.28}.habit{padding:11px}.month-head h2,.date-head h2{font-size:21px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<div class="eyebrow">MY YEAR OF GROWTH</div>
-<h1>365 · 2027</h1>
-<p>Small habits. Meaningful change.</p>
-
-<div class="tabs">
-<button id="growthTab" onclick="switchTab('growth')">Personal growth</button>
-<button id="fitnessTab" onclick="switchTab('fitness')">Gym & fitness</button>
-</div>
-
-<section class="card">
-<svg id="ring" viewBox="0 0 360 360"></svg>
-<div class="legend" id="legend"></div>
+<header><div><div class="eyebrow">MY PERSONAL JOURNEY</div><h1>A year of becoming.</h1><p class="subtitle">365 days to grow, not to be perfect.</p></div><div class="flower" id="flower" aria-hidden="true"></div></header>
+<nav class="tracker-tabs" aria-label="Trackers"><button id="growthTab" type="button" onclick="switchTab('growth')">Personal growth</button><button id="fitnessTab" type="button" onclick="switchTab('fitness')">Gym &amp; fitness</button></nav>
+<section class="stats" id="stats" aria-label="Year progress"></section>
+<div class="workspace">
+<section class="card" aria-label="Tracker calendar">
+<nav class="views" aria-label="Tracker view"><button id="calendarView" onclick="setView('calendar')">Calendar</button><button id="yearView" onclick="setView('year')">Year overview</button><button id="ringView" onclick="setView('ring')">365 ring</button></nav>
+<div id="calendarPanel"><div class="month-head"><button class="arrow" id="prevMonth" onclick="moveMonth(-1)" aria-label="Previous month">‹</button><div><h2 id="monthTitle"></h2><p id="monthSub"></p></div><button class="arrow" id="nextMonth" onclick="moveMonth(1)" aria-label="Next month">›</button></div><div class="calendar" id="calendar"></div></div>
+<div id="yearPanel" hidden><h2 class="annual-head">2027 at a glance</h2><div class="year-grid" id="yearGrid"></div></div>
+<div id="ringPanel" hidden><svg id="ring" class="ring" viewBox="0 0 360 360" role="group" aria-label="365 individually selectable dates"></svg><p class="ring-caption">Select a dot to open its daily checklist.</p></div>
+<div class="calendar-footer"><span id="monthFoot"></span><button class="today" onclick="today()">Back to today</button></div>
 </section>
-
-<section class="card">
-<div class="stats" id="stats"></div>
+<section class="card" aria-label="Daily checklist">
+<p class="section-label" id="dailyLabel">MY DAILY INTENTIONS</p>
+<div class="date-head"><button class="arrow" id="prevDay" onclick="move(-1)" aria-label="Previous day">‹</button><div><h2 id="dateTitle"></h2><p id="habitCount"></p><p id="dateNumeric"></p></div><button class="arrow" id="nextDay" onclick="move(1)" aria-label="Next day">›</button></div>
+<div class="segments" id="segments" aria-hidden="true"></div>
+<div class="habits" id="habits"></div><div id="complete"></div><p class="note" id="dailyNote">Consistency, not perfection.</p>
 </section>
-
-<section class="card">
-<div class="datebar">
-<button onclick="move(-1)">&#10094;</button>
-<div>
-<strong id="date"></strong>
-<small id="weekday"></small>
 </div>
-<button onclick="move(1)">&#10095;</button>
-</div>
-<p style="text-align:center">
-<button onclick="today()">Return to today</button>
-</p>
-<div id="habits"></div>
-<div class="bar"><div id="progress"></div></div>
-<div id="complete"></div>
-</section>
-
-<section class="card">
-<h2>My progress</h2>
-<div id="monthly"></div>
-</section>
-
-<div class="actions">
-<button onclick="backup()">Export backup</button>
-<button onclick="document.getElementById('restore').click()">Restore backup</button>
-<input type="file" id="restore" accept=".json" hidden onchange="restoreBackup(event)">
-</div>
-<p class="footer" id="saveStatus"></p>
-<p class="footer">Consistency, not perfection.</p>
+<footer><span id="saveStatus" class="save-status" role="status"></span><div><button onclick="backup()">Export backup</button><button onclick="document.getElementById('restore').click()">Restore backup</button><input type="file" id="restore" accept=".json,application/json" hidden onchange="restoreBackup(event)"></div></footer>
+<p class="storage-note">Progress is saved in this browser on this device. Export a backup regularly to protect your progress.</p>
 </main>
-
 <script>
-const colours=[
-'#b078c9','#df78a4','#e88484',
-'#e9a05f','#d5b44e','#8db65d',
-'#45ae91','#49b6bf','#659bdc',
-'#827bd5','#c58ba8','#bd7866'
-];
-const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const growthHabits=[
-'Follow my training or recovery plan and nourish my body.',
-'Take one step towards becoming a competent, registered pharmacist in a job I enjoy.',
-'Be intentional with spending and work towards financial independence.',
-'Show my partner love, appreciation and patience.',
-'Spend 15–30 minutes developing my clinical knowledge.',
-'Follow a realistic routine and treat myself with kindness, including around food.'
-];
-const fitnessHabits=[
-'Complete gym session',
-'Hit 120 g protein',
-'Hit 10,000 steps'
-];
-const key='my-growth-2027-v1';
-let data={growth:{},fitness:{}};
-try{
-const saved=localStorage.getItem(key);
-if(saved)data=JSON.parse(saved);
-}catch(e){}
-let tab='growth';
-let selected=0;
-const el=id=>document.getElementById(id);
-const dayDate=i=>new Date(Date.UTC(2027,0,i+1));
-const month=i=>dayDate(i).getUTCMonth();
-function today(){
-const now=new Date();
-selected=Math.max(0,Math.min(364,
-Math.floor((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2027,0,1))/86400000)));
-render();
-}
-function record(i){
-return data[tab][i]||(data[tab][i]={checks:[],done:false});
-}
-function isDone(i){
-const r=data[tab][i];
-return !!(r&&(tab==='growth'?r.done:r.checks.includes(0)));
-}
-function save(){
-try{
-localStorage.setItem(key,JSON.stringify(data));
-el('saveStatus').textContent='Progress saved on this device';
-}catch(e){
-el('saveStatus').textContent='Unable to save. Export a backup.';
-}
-}
+'use strict';
+const colours=['#F2CCD9','#E0D1F2','#D4E7CE','#CDE3F5','#F9E9B5','#F5D7C1','#E6CDE5','#C9E7DF','#EADBC7','#F3CDC1','#D5D9F2','#CCE4EB'];
+const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+// Stable IDs retain existing progress. Career (ID 1) is hidden, not renumbered.
+const growth=[{id:0,title:'Health',desc:'Follow my training or recovery plan and nourish my body.',icon:'health',colour:'#D4E7CE'},{id:2,title:'Finances',desc:'Be intentional with spending and work towards financial independence.',icon:'wallet',colour:'#F9E9B5'},{id:3,title:'Relationship',desc:'Show love, appreciation and patience.',icon:'heart',colour:'#F2CCD9'},{id:4,title:'Knowledge',desc:'Learn something meaningful today.',icon:'book',colour:'#CDE3F5'},{id:5,title:'Personal wellbeing',desc:'Make time for myself and personal growth.',icon:'sparkles',colour:'#E0D1F2'}];
+const fitness=[{id:0,title:'Training',desc:'Complete gym session',icon:'gym',colour:'#D4E7CE'},{id:1,title:'Nutrition',desc:'Hit 120 g protein',icon:'health',colour:'#F9E9B5'},{id:2,title:'Movement',desc:'Hit 10,000 steps',icon:'sparkles',colour:'#CDE3F5'}];
+const paths={health:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/><path d="M3 12h5l2-4 3 8 2-4h6"/>',wallet:'<rect x="3" y="5" width="18" height="15" rx="3"/><path d="M3 8V5l13-3v3m5 6h-5a2.5 2.5 0 0 0 0 5h5"/><path d="M16 13.5h.01"/>',heart:'<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',book:'<path d="M12 7C9 4 5 4 2 5v14c4-1 7 0 10 2 3-2 6-3 10-2V5c-3-1-7-1-10 2Zm0 0v14"/>',sparkles:'<path d="m12 3 2.4 6.6L21 12l-6.6 2.4L12 21l-2.4-6.6L3 12l6.6-2.4L12 3ZM5 2v5M2.5 4.5h5M20 17v5m-2.5-2.5h5"/>',gym:'<path d="m6 5 13 13M5 3 3 5l4 4 2-2-4-4Zm14 12-2 2 4 4 2-2-4-4ZM3 9l6-6m6 18 6-6M9 15l6-6"/>',flower:'<circle cx="12" cy="12" r="2.5"/><path d="M12 9c-5-8 5-8 0 0m2.6 1.5c4-8 9 1 0 0m0 3c9 0 4 9 0 0M12 15c5 8-5 8 0 0m-2.6-1.5c-4 8-9-1 0 0m0-3c-9 0-4-9 0 0"/>'};
+const icon=name=>`<svg viewBox="0 0 24 24" aria-hidden="true">${paths[name]}</svg>`;
+const key='my-growth-2027-v1',viewKey='my-growth-2027-view',origin=Date.UTC(2027,0,1),dayMs=86400000;
+const el=id=>document.getElementById(id),allDays=Array.from({length:365},(_,i)=>i),date=i=>new Date(origin+i*dayMs),month=i=>date(i).getUTCMonth(),monthStart=m=>Math.round((Date.UTC(2027,m,1)-origin)/dayMs),monthLength=m=>new Date(Date.UTC(2027,m+1,0)).getUTCDate();
+let data={growth:{},fitness:{}},tab='growth',selected=0,view='calendar',storageProblem=false,loadFailed=false;
+function validate(raw){if(!raw||typeof raw!=='object')throw Error('Invalid backup');const result={growth:{},fitness:{}};for(const t of ['growth','fitness']){const group=raw[t];if(!group||typeof group!=='object'||Array.isArray(group))throw Error('Invalid tracker');for(const [k,r] of Object.entries(group)){if(!/^\d+$/.test(k)||+k>364||!r||!Array.isArray(r.checks)||!r.checks.every(x=>Number.isInteger(x)&&x>=0&&x<(t==='growth'?6:3)))throw Error('Invalid day');result[t][+k]={checks:[...new Set(r.checks)],done:!!r.done}}}return result}
+try{const raw=localStorage.getItem(key);if(raw)data=validate(JSON.parse(raw));const v=localStorage.getItem(viewKey);if(['calendar','year','ring'].includes(v))view=v}catch(e){storageProblem=true;loadFailed=true}
+const todayIndex=()=>{const n=new Date();return Math.floor((Date.UTC(n.getFullYear(),n.getMonth(),n.getDate())-origin)/dayMs)};
+const dateString=i=>date(i).toLocaleDateString('en-GB',{timeZone:'UTC'});
+const activeHabits=()=>tab==='growth'?growth:fitness;
+const record=i=>data[tab][i]||{checks:[],done:false};
+const edit=i=>data[tab][i]||(data[tab][i]={checks:[],done:false});
+const isDone=i=>tab==='growth'?record(i).done:record(i).checks.includes(0);
+const monthCount=m=>allDays.filter(i=>month(i)===m&&isDone(i)).length;
+function status(message,error=false){el('saveStatus').textContent=message;el('saveStatus').classList.toggle('error',error)}
+function save(){if(loadFailed){status('Existing saved data could not be loaded — restore a backup to resume saving',true);return}try{localStorage.setItem(key,JSON.stringify(data));storageProblem=false;status('Saved on this device')}catch(e){storageProblem=true;status('Unable to save — export a backup',true)}}
+function today(){selectDay(Math.max(0,Math.min(364,todayIndex())))}
+function selectDay(i){selected=Math.max(0,Math.min(364,i));render()}
+function move(n){selectDay(selected+n)}
+function moveMonth(n){const m=month(selected)+n;if(m>=0&&m<12)selectDay(monthStart(m)+Math.min(date(selected).getUTCDate(),monthLength(m))-1)}
 function switchTab(t){tab=t;render()}
-function move(n){
-selected=Math.max(0,Math.min(364,selected+n));
-render();
-}
-function toggle(i){
-const r=record(selected);
-r.checks=r.checks.includes(i)?
-r.checks.filter(x=>x!==i):[...r.checks,i];
-save();render();
-}
-function completeDay(){
-const r=record(selected);
-r.done=!r.done;
-save();render();
-}
-function count(){
-return Array.from({length:365},(_,i)=>i).filter(isDone).length;
-}
-function drawRing(){
-const s=el('ring');
-s.innerHTML='';
-const ns='http://www.w3.org/2000/svg';
-function add(tag,attrs,text){
-const node=document.createElementNS(ns,tag);
-Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,v));
-if(text!==undefined)node.textContent=text;
-s.appendChild(node);return node;
-}
-for(let i=0;i<365;i++){
-const a=i*Math.PI*2/365-Math.PI/2;
-const r=148+(i%3-1)*11;
-const x=180+r*Math.cos(a),y=180+r*Math.sin(a);
-const c=colours[month(i)];
-const dot=add('circle',{
-cx:x,cy:y,r:3.2,
-fill:isDone(i)?c:'none',
-stroke:c,'stroke-width':1
-});
-if(i===selected)add('circle',{
-cx:x,cy:y,r:5,fill:'none',
-stroke:c,'stroke-width':1
-});
-const hit=add('circle',{
-cx:x,cy:y,r:4.5,fill:'transparent',
-tabindex:0,role:'button',
-'aria-label':dayDate(i).toLocaleDateString('en-GB',{timeZone:'UTC'})
-});
-function selectDot(){
-selected=i;
-if(tab==='growth')completeDay();
-else toggle(0);
-}
-hit.style.cursor='pointer';
-hit.onclick=selectDot;
-hit.onkeydown=e=>{
-if(e.key==='Enter'||e.key===' '){
-e.preventDefault();selectDot();
-}};
-}
-const n=count(),target=tab==='growth'?365:208;
-add('text',{x:180,y:120,'text-anchor':'middle',fill:'var(--muted)','font-size':11,'letter-spacing':2},
-tab==='growth'?'DAYS COMPLETED':'GYM SESSIONS');
-add('text',{x:180,y:192,'text-anchor':'middle',fill:'var(--ink)','font-size':76,'font-weight':500},n);
-add('text',{x:180,y:215,'text-anchor':'middle',fill:'var(--muted)','font-size':12},'OF '+target);
-add('text',{x:180,y:241,'text-anchor':'middle',fill:colours[month(selected)],'font-size':15},(n/target*100).toFixed(1)+'% complete');
-}
-function render(){
-document.documentElement.style.setProperty('--accent',colours[month(selected)]);
-el('growthTab').classList.toggle('active',tab==='growth');
-el('fitnessTab').classList.toggle('active',tab==='fitness');
-drawRing();
-el('legend').innerHTML=months.map((m,i)=>
-`<button onclick="jump(${i})"><span class="dot" style="background:${colours[i]}"></span>${m}</button>`).join('');
-const d=dayDate(selected);
-el('date').textContent=d.toLocaleDateString('en-GB',{timeZone:'UTC'});
-el('weekday').textContent=d.toLocaleDateString('en-GB',{weekday:'long',timeZone:'UTC'});
-const habits=tab==='growth'?growthHabits:fitnessHabits;
-const r=record(selected);
-el('habits').innerHTML=habits.map((h,i)=>
-`<label class="habit"><input type="checkbox" ${r.checks.includes(i)?'checked':''} onchange="toggle(${i})"><span>${h}</span></label>`).join('');
-el('progress').style.width=(r.checks.length/habits.length*100)+'%';
-el('complete').innerHTML=tab==='growth'?
-`<button class="primary" onclick="completeDay()">${r.done?'✓ Day completed — undo':'Complete this day'}</button>`:'';
-const n=count();
-const start=selected-(d.getUTCDay()+6)%7;
-let week=0;
-for(let i=start;i<start+7;i++)if(i>=0&&i<365&&isDone(i))week++;
-const target=tab==='growth'?365:208;
-const metrics=[
-[n,tab==='growth'?'Days completed':'Gym sessions'],
-[week+'/'+(tab==='growth'?7:4),'Selected week'],
-[Math.max(0,target-n),'Remaining']
-];
-el('stats').innerHTML=metrics.map(([v,l])=>`<div class="stat"><strong>${v}</strong><small>${l}</small></div>`).join('');
-el('monthly').innerHTML=months.map((m,j)=>{
-let total=0;
-for(let i=0;i<365;i++)if(month(i)===j&&isDone(i))total++;
-const max=new Date(Date.UTC(2027,j+1,0)).getUTCDate();
-return `<div style="display:flex;align-items:center;gap:12px;margin:12px 0;font-size:12px"><span style="width:30px">${m}</span><div class="bar" style="flex:1;margin:0"><div style="background:${colours[j]};width:${total/max*100}%"></div></div><span style="width:24px;text-align:right">${total}</span></div>`;
-}).join('');
-}
-function jump(m){
-selected=Math.round((Date.UTC(2027,m,1)-Date.UTC(2027,0,1))/86400000);
-render();
-}
-function backup(){
-const blob=new Blob([JSON.stringify(data)],{type:'application/json'});
-const url=URL.createObjectURL(blob);
-const a=document.createElement('a');
-a.href=url;a.download='growth-2027-backup.json';
-a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
-}
-async function restoreBackup(e){
-try{
-const restored=JSON.parse(await e.target.files[0].text());
-for(const t of ['growth','fitness']){
-if(!restored[t]||typeof restored[t]!=='object')throw Error();
-for(const [k,r] of Object.entries(restored[t])){
-if(!/^\d+$/.test(k)||Number(k)>364||!r||!Array.isArray(r.checks)||!r.checks.every(x=>Number.isInteger(x)&&x>=0&&x<(t==='growth'?6:3)))throw Error();
-}
-}
-if(confirm('Replace current progress with this backup?')){
-data=restored;save();render();
-}
-}catch(err){alert('Invalid backup file.')}
-e.target.value='';
-}
-today();
-save();
+function setView(v){view=v;try{localStorage.setItem(viewKey,v)}catch(e){}render()}
+function jump(m){selected=monthStart(m);setView('calendar')}
+function toggle(id){const r=edit(selected);r.checks=r.checks.includes(id)?r.checks.filter(x=>x!==id):[...r.checks,id];save();render();el('habit-'+id)?.focus({preventScroll:true})}
+function completeDay(){const r=edit(selected);r.done=!r.done;save();render();el('completeButton')?.focus({preventScroll:true})}
+function renderCalendar(){const m=month(selected),start=monthStart(m),len=monthLength(m),offset=(date(start).getUTCDay()+6)%7;el('monthTitle').textContent=months[m]+' 2027';el('monthSub').textContent=monthCount(m)+' of '+len+' days completed';el('prevMonth').disabled=m===0;el('nextMonth').disabled=m===11;const nodes=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(w=>`<div class="weekday">${w}</div>`);for(let j=0;j<offset;j++)nodes.push('<div aria-hidden="true"></div>');for(let j=0;j<len;j++){const i=start+j;nodes.push(`<button class="day ${isDone(i)?'done':''} ${i===selected?'selected':''} ${i===todayIndex()?'today-date':''}" onclick="selectDay(${i})" aria-pressed="${i===selected}" aria-label="${dateString(i)}, ${isDone(i)?'completed':'not completed'}"><span class="num">${j+1}</span><span class="mark" aria-hidden="true">✓</span></button>`)}el('calendar').innerHTML=nodes.join('')}
+function renderYear(){el('yearGrid').innerHTML=months.map((name,m)=>{const start=monthStart(m),offset=(date(start).getUTCDay()+6)%7,len=monthLength(m);return `<button class="month-tile" style="--tile:${colours[m]}" onclick="jump(${m})" aria-label="${name}, ${monthCount(m)} completed"><strong>${name}</strong><span class="mini-calendar">${'<i class="mini-day empty"></i>'.repeat(offset)}${Array.from({length:len},(_,j)=>`<i class="mini-day ${isDone(start+j)?'done':''}"></i>`).join('')}${'<i class="mini-day empty"></i>'.repeat(42-offset-len)}</span></button>`}).join('')}
+function renderRing(){const s=el('ring'),ns='http://www.w3.org/2000/svg';s.replaceChildren();function add(tag,attrs,value){const node=document.createElementNS(ns,tag);Object.entries(attrs).forEach(([k,v])=>node.setAttribute(k,v));if(value!==undefined)node.textContent=value;s.append(node);return node}for(let i=0;i<365;i++){const a=i*2*Math.PI/365-Math.PI/2,r=149+(i%3-1)*12,x=180+r*Math.cos(a),y=180+r*Math.sin(a),c=colours[month(i)];const dot=add('circle',{cx:x,cy:y,r:3.2,fill:isDone(i)?c:'#fff',stroke:c,'stroke-width':1.25,'aria-hidden':'true'});if(i===selected)add('circle',{cx:x,cy:y,r:5,fill:'none',stroke:'#a58ba8','stroke-width':1.2,'pointer-events':'none'});const hit=add('circle',{class:'ring-dot',cx:x,cy:y,r:4.3,fill:'transparent',tabindex:0,role:'button','aria-label':dateString(i)+', '+(isDone(i)?'completed':'not completed')});hit.onclick=()=>selectDay(i);hit.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selectDay(i)}}}const n=allDays.filter(isDone).length,target=tab==='growth'?365:208;add('text',{x:180,y:143,'text-anchor':'middle','font-size':11,'letter-spacing':2.5,fill:'#756a7b'},tab==='growth'?'MY 2027':'GYM SESSIONS');add('text',{x:180,y:189,'text-anchor':'middle','font-size':39,'font-weight':650,fill:'#49414f'},n+'/'+target);add('text',{x:180,y:214,'text-anchor':'middle','font-size':13,fill:'#756a7b'},(n/target*100).toFixed(1)+'% completed')}
+function render(){const m=month(selected),r=record(selected),habits=activeHabits(),n=allDays.filter(isDone).length,target=tab==='growth'?365:208,done=isDone(selected),h=habits.filter(a=>r.checks.includes(a.id)).length;document.documentElement.style.setProperty('--accent',colours[m]);for(const t of ['growth','fitness'])el(t+'Tab').setAttribute('aria-pressed',String(t===tab));for(const v of ['calendar','year','ring']){el(v+'View').setAttribute('aria-pressed',String(v===view));el(v+'Panel').hidden=v!==view}const stats=[[n+'/'+target,'Completed','#E0D1F2'],[(n/target*100).toFixed(1)+'%','Year progress','#D4E7CE'],[Math.max(0,target-n),'Remaining','#F9E9B5']];el('stats').innerHTML=stats.map(([value,label,c])=>`<div class="stat" style="--edge:${c}"><strong>${value}</strong><span>${label}</span></div>`).join('');if(view==='calendar')renderCalendar();else if(view==='year')renderYear();else renderRing();el('monthFoot').textContent=monthCount(m)+' completed this month';el('dailyLabel').textContent=tab==='growth'?'MY DAILY INTENTIONS':'MY FITNESS INTENTIONS';el('dateTitle').textContent=date(selected).toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'UTC'});el('dateNumeric').textContent=dateString(selected)+(selected===todayIndex()?' · Today':'');el('habitCount').textContent=h+' of '+habits.length+' habits completed';el('prevDay').disabled=selected===0;el('nextDay').disabled=selected===364;el('segments').innerHTML=habits.map(a=>`<i class="segment ${r.checks.includes(a.id)?'checked':''}" style="--habit:${a.colour}"></i>`).join('');el('habits').innerHTML=habits.map(a=>{const checked=r.checks.includes(a.id);return `<label class="habit ${checked?'checked':''}" style="--habit:${a.colour}"><span class="habit-icon">${icon(a.icon)}</span><span class="habit-text"><strong>${a.title}</strong><span>${a.desc}</span></span><input type="checkbox" id="habit-${a.id}" ${checked?'checked':''} onchange="toggle(${a.id})"></label>`}).join('');el('complete').innerHTML=tab==='growth'?`<button id="completeButton" class="complete ${done?'done':''}" aria-pressed="${done}" onclick="completeDay()">${done?'✓ Day completed · undo':'○ Complete this day'}</button>`:'';el('dailyNote').textContent=tab==='growth'?'Consistency, not perfection.':'Tick Training to count a gym session.'}
+function backup(){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='growth-2027-backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500)}
+async function restoreBackup(e){try{if(!e.target.files[0])return;const restored=validate(JSON.parse(await e.target.files[0].text()));if(confirm('Replace current progress with this backup?')){data=restored;loadFailed=false;save();render()}}catch(err){alert('Invalid backup. Your current progress has not changed.')}finally{e.target.value=''}}
+el('flower').innerHTML=icon('flower');today();status(storageProblem?'Could not load saved progress — restore a backup':'Progress stored on this device',storageProblem);
 </script>
 </body>
 </html>
